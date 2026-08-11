@@ -1,0 +1,109 @@
+{
+  "test_cases": [
+    {
+      "id": "q1",
+      "input": "What is Python?",
+      "system_prompt": "Answer the user's question accurately and concisely.",
+      "output_a": "Python is a high-level programming language commonly used for web development, automation, data analysis, and machine learning.",
+      "output_b": "Python is a type of snake that is mainly used for programming computers."
+    },
+    {
+      "id": "q2",
+      "input": "What is the capital of France?",
+      "system_prompt": "Answer the question with the correct factual answer.",
+      "output_a": "The capital of France is Paris.",
+      "output_b": "France has Paris as its capital city."
+    },
+    {
+      "id": "q3",
+      "input": "Explain photosynthesis in one sentence.",
+      "system_prompt": "Answer in exactly one sentence.",
+      "output_a": "Photosynthesis is the process by which plants use light energy to convert carbon dioxide and water into glucose and oxygen.",
+      "output_b": "Plants use sunlight to make food from carbon dioxide and water, releasing oxygen."
+    },
+    {
+      "id": "q4",
+      "input": "What is 15 multiplied by 4?",
+      "system_prompt": "Give the correct numerical answer.",
+      "output_a": "15 multiplied by 4 equals 60.",
+      "output_b": "15 multiplied by 4 equals 45."
+    },
+    {
+      "id": "q5",
+      "input": "What does CPU stand for?",
+      "system_prompt": "Give a concise factual answer.",
+      "output_a": "CPU stands for Central Processing Unit.",
+      "output_b": "CPU stands for Computer Processing Utility."
+    },
+    {
+      "id": "q6",
+      "input": "Give two benefits of exercise.",
+      "system_prompt": "Answer with exactly two benefits.",
+      "output_a": "Exercise can improve cardiovascular health and help maintain healthy body weight.",
+      "output_b": "Exercise improves health, reduces stress, improves sleep, strengthens muscles, increases energy, and can help with weight management."
+    },
+    {
+      "id": "q7",
+      "input": "What is a database?",
+      "system_prompt": "Explain the concept simply for a beginner.",
+      "output_a": "A database is an organized collection of data that can be stored, managed, and retrieved efficiently.",
+      "output_b": "A database is a computer screen where people type information."
+    },
+    {
+      "id": "q8",
+      "input": "What is the boiling point of water at sea level?",
+      "system_prompt": "Give the standard scientific answer.",
+      "output_a": "Water boils at 100 degrees Celsius at standard atmospheric pressure.",
+      "output_b": "Water boils at approximately 50 degrees Celsius at sea level."
+    },
+    {
+      "id": "q9",
+      "input": "Explain machine learning briefly.",
+      "system_prompt": "Answer in two sentences or fewer.",
+      "output_a": "Machine learning is a branch of AI where systems learn patterns from data to make predictions or decisions without being explicitly programmed for every case.",
+      "output_b": "Machine learning means manually writing every rule that a computer follows."
+    },
+    {
+      "id": "q10",
+      "input": "What is HTML used for?",
+      "system_prompt": "Give a concise and accurate explanation.",
+      "output_a": "HTML is used to structure the content and elements of web pages.",
+      "output_b": "HTML is primarily used to store relational databases."
+    },
+    {
+      "id": "q11",
+      "input": "What is 100 divided by 4?",
+      "system_prompt": "Return the correct answer and no unnecessary explanation.",
+      "output_a": "25",
+      "output_b": "100 divided by 4 is 25, because 4 goes into 100 twenty-five times."
+    },
+    {
+      "id": "q12",
+      "input": "Why is sleep important?",
+      "system_prompt": "Explain clearly for a general audience.",
+      "output_a": "Sleep supports physical recovery, memory, learning, immune function, and overall health.",
+      "output_b": "Sleep is unnecessary because the brain stops working completely during sleep."
+    },
+    {
+      "id": "q13",
+      "input": "What is an API?",
+      "system_prompt": "Explain the concept to a beginner using simple language.",
+      "output_a": "An API is a set of rules that allows different software applications to communicate and exchange data.",
+      "output_b": "An API is a physical cable used to connect two computers."
+    },
+    {
+      "id": "q14",
+      "input": "Name the largest planet in our solar system.",
+      "system_prompt": "Give only the planet's name.",
+      "output_a": "Jupiter",
+      "output_b": "The largest planet in our solar system is Jupiter, which is a gas giant."
+    },
+    {
+      "id": "q15",
+      "input": "What is cybersecurity?",
+      "system_prompt": "Give a concise definition.",
+      "output_a": "Cybersecurity is the practice of protecting computers, networks, systems, and data from unauthorized access and attacks.",
+      "output_b": "Cybersecurity is the process of making websites look attractive."
+    }
+  ]
+}
